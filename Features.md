@@ -2,7 +2,7 @@
 
 ### Posts (`CRUD`)
 - Made up of a single image, a caption, and a number of optional tags
-- Can have [comments](#comments) attached to them
+- Can have comments attached to them
 
 ### Comments (`CRUD`)
 - Can be left on posts
